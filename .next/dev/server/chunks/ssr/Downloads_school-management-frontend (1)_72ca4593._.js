@@ -1,0 +1,1480 @@
+module.exports = [
+"[project]/Downloads/school-management-frontend (1)/components/ui/page-header.tsx [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "PageHeader",
+    ()=>PageHeader
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/Downloads/school-management-frontend (1)/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react-jsx-dev-runtime.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$components$2f$ui$2f$button$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/Downloads/school-management-frontend (1)/components/ui/button.tsx [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/Downloads/school-management-frontend (1)/node_modules/next/dist/client/app-dir/link.js [app-ssr] (ecmascript)");
+"use client";
+;
+;
+;
+function PageHeader({ title, description, action }) {
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+        className: "flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between mb-6",
+        children: [
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                children: [
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h1", {
+                        className: "text-2xl font-bold text-foreground",
+                        children: title
+                    }, void 0, false, {
+                        fileName: "[project]/Downloads/school-management-frontend (1)/components/ui/page-header.tsx",
+                        lineNumber: 22,
+                        columnNumber: 9
+                    }, this),
+                    description && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                        className: "mt-1 text-sm text-muted-foreground",
+                        children: description
+                    }, void 0, false, {
+                        fileName: "[project]/Downloads/school-management-frontend (1)/components/ui/page-header.tsx",
+                        lineNumber: 23,
+                        columnNumber: 25
+                    }, this)
+                ]
+            }, void 0, true, {
+                fileName: "[project]/Downloads/school-management-frontend (1)/components/ui/page-header.tsx",
+                lineNumber: 21,
+                columnNumber: 7
+            }, this),
+            action && (action.href ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$components$2f$ui$2f$button$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Button"], {
+                asChild: true,
+                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
+                    href: action.href,
+                    children: [
+                        action.icon && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(action.icon, {
+                            className: "h-4 w-4 mr-2"
+                        }, void 0, false, {
+                            fileName: "[project]/Downloads/school-management-frontend (1)/components/ui/page-header.tsx",
+                            lineNumber: 29,
+                            columnNumber: 31
+                        }, this),
+                        action.label
+                    ]
+                }, void 0, true, {
+                    fileName: "[project]/Downloads/school-management-frontend (1)/components/ui/page-header.tsx",
+                    lineNumber: 28,
+                    columnNumber: 13
+                }, this)
+            }, void 0, false, {
+                fileName: "[project]/Downloads/school-management-frontend (1)/components/ui/page-header.tsx",
+                lineNumber: 27,
+                columnNumber: 11
+            }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$components$2f$ui$2f$button$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Button"], {
+                onClick: action.onClick,
+                children: [
+                    action.icon && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(action.icon, {
+                        className: "h-4 w-4 mr-2"
+                    }, void 0, false, {
+                        fileName: "[project]/Downloads/school-management-frontend (1)/components/ui/page-header.tsx",
+                        lineNumber: 35,
+                        columnNumber: 29
+                    }, this),
+                    action.label
+                ]
+            }, void 0, true, {
+                fileName: "[project]/Downloads/school-management-frontend (1)/components/ui/page-header.tsx",
+                lineNumber: 34,
+                columnNumber: 11
+            }, this))
+        ]
+    }, void 0, true, {
+        fileName: "[project]/Downloads/school-management-frontend (1)/components/ui/page-header.tsx",
+        lineNumber: 20,
+        columnNumber: 5
+    }, this);
+}
+}),
+"[project]/Downloads/school-management-frontend (1)/components/ui/card.tsx [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "Card",
+    ()=>Card,
+    "CardAction",
+    ()=>CardAction,
+    "CardContent",
+    ()=>CardContent,
+    "CardDescription",
+    ()=>CardDescription,
+    "CardFooter",
+    ()=>CardFooter,
+    "CardHeader",
+    ()=>CardHeader,
+    "CardTitle",
+    ()=>CardTitle
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/Downloads/school-management-frontend (1)/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react-jsx-dev-runtime.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$lib$2f$utils$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/Downloads/school-management-frontend (1)/lib/utils.ts [app-ssr] (ecmascript)");
+;
+;
+function Card({ className, ...props }) {
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+        "data-slot": "card",
+        className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$lib$2f$utils$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["cn"])('bg-card text-card-foreground flex flex-col gap-6 rounded-xl border py-6 shadow-sm', className),
+        ...props
+    }, void 0, false, {
+        fileName: "[project]/Downloads/school-management-frontend (1)/components/ui/card.tsx",
+        lineNumber: 7,
+        columnNumber: 5
+    }, this);
+}
+function CardHeader({ className, ...props }) {
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+        "data-slot": "card-header",
+        className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$lib$2f$utils$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["cn"])('@container/card-header grid auto-rows-min grid-rows-[auto_auto] items-start gap-2 px-6 has-data-[slot=card-action]:grid-cols-[1fr_auto] [.border-b]:pb-6', className),
+        ...props
+    }, void 0, false, {
+        fileName: "[project]/Downloads/school-management-frontend (1)/components/ui/card.tsx",
+        lineNumber: 20,
+        columnNumber: 5
+    }, this);
+}
+function CardTitle({ className, ...props }) {
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+        "data-slot": "card-title",
+        className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$lib$2f$utils$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["cn"])('leading-none font-semibold', className),
+        ...props
+    }, void 0, false, {
+        fileName: "[project]/Downloads/school-management-frontend (1)/components/ui/card.tsx",
+        lineNumber: 33,
+        columnNumber: 5
+    }, this);
+}
+function CardDescription({ className, ...props }) {
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+        "data-slot": "card-description",
+        className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$lib$2f$utils$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["cn"])('text-muted-foreground text-sm', className),
+        ...props
+    }, void 0, false, {
+        fileName: "[project]/Downloads/school-management-frontend (1)/components/ui/card.tsx",
+        lineNumber: 43,
+        columnNumber: 5
+    }, this);
+}
+function CardAction({ className, ...props }) {
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+        "data-slot": "card-action",
+        className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$lib$2f$utils$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["cn"])('col-start-2 row-span-2 row-start-1 self-start justify-self-end', className),
+        ...props
+    }, void 0, false, {
+        fileName: "[project]/Downloads/school-management-frontend (1)/components/ui/card.tsx",
+        lineNumber: 53,
+        columnNumber: 5
+    }, this);
+}
+function CardContent({ className, ...props }) {
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+        "data-slot": "card-content",
+        className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$lib$2f$utils$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["cn"])('px-6', className),
+        ...props
+    }, void 0, false, {
+        fileName: "[project]/Downloads/school-management-frontend (1)/components/ui/card.tsx",
+        lineNumber: 66,
+        columnNumber: 5
+    }, this);
+}
+function CardFooter({ className, ...props }) {
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+        "data-slot": "card-footer",
+        className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$lib$2f$utils$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["cn"])('flex items-center px-6 [.border-t]:pt-6', className),
+        ...props
+    }, void 0, false, {
+        fileName: "[project]/Downloads/school-management-frontend (1)/components/ui/card.tsx",
+        lineNumber: 76,
+        columnNumber: 5
+    }, this);
+}
+;
+}),
+"[project]/Downloads/school-management-frontend (1)/components/ui/status-badge.tsx [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "StatusBadge",
+    ()=>StatusBadge
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/Downloads/school-management-frontend (1)/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react-jsx-dev-runtime.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$lib$2f$utils$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/Downloads/school-management-frontend (1)/lib/utils.ts [app-ssr] (ecmascript)");
+;
+;
+const variantStyles = {
+    default: "bg-primary/10 text-primary",
+    success: "bg-accent/10 text-accent",
+    warning: "bg-warning/10 text-warning-foreground",
+    destructive: "bg-destructive/10 text-destructive",
+    secondary: "bg-secondary text-secondary-foreground"
+};
+const statusToVariant = {
+    active: "success",
+    paid: "success",
+    present: "success",
+    completed: "success",
+    adequate: "success",
+    pending: "warning",
+    late: "warning",
+    low: "warning",
+    upcoming: "warning",
+    scheduled: "default",
+    inactive: "secondary",
+    absent: "destructive",
+    overdue: "destructive",
+    on_leave: "secondary"
+};
+function StatusBadge({ status, variant }) {
+    const resolvedVariant = variant || statusToVariant[status.toLowerCase()] || "default";
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+        className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$lib$2f$utils$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["cn"])("inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-medium capitalize", variantStyles[resolvedVariant]),
+        children: status.replace("_", " ")
+    }, void 0, false, {
+        fileName: "[project]/Downloads/school-management-frontend (1)/components/ui/status-badge.tsx",
+        lineNumber: 37,
+        columnNumber: 5
+    }, this);
+}
+}),
+"[project]/Downloads/school-management-frontend (1)/data/mock-data.ts [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+// Students Data
+__turbopack_context__.s([
+    "attendance",
+    ()=>attendance,
+    "classes",
+    ()=>classes,
+    "dashboardStats",
+    ()=>dashboardStats,
+    "exams",
+    ()=>exams,
+    "fees",
+    ()=>fees,
+    "homework",
+    ()=>homework,
+    "hostelRooms",
+    ()=>hostelRooms,
+    "inventory",
+    ()=>inventory,
+    "libraryBooks",
+    ()=>libraryBooks,
+    "results",
+    ()=>results,
+    "students",
+    ()=>students,
+    "subjects",
+    ()=>subjects,
+    "teachers",
+    ()=>teachers,
+    "timetable",
+    ()=>timetable,
+    "transportRoutes",
+    ()=>transportRoutes
+]);
+const students = [
+    {
+        id: "STU001",
+        name: "Emma Wilson",
+        class: "10-A",
+        rollNo: "101",
+        gender: "Female",
+        dob: "2008-05-15",
+        phone: "555-0101",
+        email: "emma@student.school.com",
+        address: "123 Oak St",
+        parentName: "Robert Wilson",
+        parentPhone: "555-0102",
+        admissionDate: "2020-06-01",
+        status: "active"
+    },
+    {
+        id: "STU002",
+        name: "James Brown",
+        class: "10-A",
+        rollNo: "102",
+        gender: "Male",
+        dob: "2008-03-22",
+        phone: "555-0103",
+        email: "james@student.school.com",
+        address: "456 Pine St",
+        parentName: "Michael Brown",
+        parentPhone: "555-0104",
+        admissionDate: "2020-06-01",
+        status: "active"
+    },
+    {
+        id: "STU003",
+        name: "Sophia Davis",
+        class: "10-B",
+        rollNo: "103",
+        gender: "Female",
+        dob: "2008-08-10",
+        phone: "555-0105",
+        email: "sophia@student.school.com",
+        address: "789 Elm St",
+        parentName: "David Davis",
+        parentPhone: "555-0106",
+        admissionDate: "2020-06-01",
+        status: "active"
+    },
+    {
+        id: "STU004",
+        name: "Oliver Johnson",
+        class: "9-A",
+        rollNo: "201",
+        gender: "Male",
+        dob: "2009-01-28",
+        phone: "555-0107",
+        email: "oliver@student.school.com",
+        address: "321 Maple St",
+        parentName: "William Johnson",
+        parentPhone: "555-0108",
+        admissionDate: "2021-06-01",
+        status: "active"
+    },
+    {
+        id: "STU005",
+        name: "Ava Martinez",
+        class: "9-A",
+        rollNo: "202",
+        gender: "Female",
+        dob: "2009-04-12",
+        phone: "555-0109",
+        email: "ava@student.school.com",
+        address: "654 Cedar St",
+        parentName: "Carlos Martinez",
+        parentPhone: "555-0110",
+        admissionDate: "2021-06-01",
+        status: "active"
+    },
+    {
+        id: "STU006",
+        name: "Liam Anderson",
+        class: "9-B",
+        rollNo: "203",
+        gender: "Male",
+        dob: "2009-07-05",
+        phone: "555-0111",
+        email: "liam@student.school.com",
+        address: "987 Birch St",
+        parentName: "Thomas Anderson",
+        parentPhone: "555-0112",
+        admissionDate: "2021-06-01",
+        status: "active"
+    },
+    {
+        id: "STU007",
+        name: "Isabella Garcia",
+        class: "8-A",
+        rollNo: "301",
+        gender: "Female",
+        dob: "2010-02-18",
+        phone: "555-0113",
+        email: "isabella@student.school.com",
+        address: "147 Walnut St",
+        parentName: "Jose Garcia",
+        parentPhone: "555-0114",
+        admissionDate: "2022-06-01",
+        status: "active"
+    },
+    {
+        id: "STU008",
+        name: "Noah Taylor",
+        class: "8-A",
+        rollNo: "302",
+        gender: "Male",
+        dob: "2010-06-30",
+        phone: "555-0115",
+        email: "noah@student.school.com",
+        address: "258 Cherry St",
+        parentName: "Daniel Taylor",
+        parentPhone: "555-0116",
+        admissionDate: "2022-06-01",
+        status: "inactive"
+    }
+];
+const teachers = [
+    {
+        id: "TCH001",
+        name: "Dr. Sarah Mitchell",
+        subject: "Mathematics",
+        qualification: "Ph.D. Mathematics",
+        experience: "15 years",
+        phone: "555-1001",
+        email: "sarah@school.com",
+        address: "100 Faculty Lane",
+        joinDate: "2015-08-01",
+        salary: 75000,
+        status: "active"
+    },
+    {
+        id: "TCH002",
+        name: "Prof. John Smith",
+        subject: "Physics",
+        qualification: "M.Sc. Physics",
+        experience: "12 years",
+        phone: "555-1002",
+        email: "john@school.com",
+        address: "101 Faculty Lane",
+        joinDate: "2016-08-01",
+        salary: 70000,
+        status: "active"
+    },
+    {
+        id: "TCH003",
+        name: "Ms. Emily Davis",
+        subject: "English",
+        qualification: "M.A. English Literature",
+        experience: "8 years",
+        phone: "555-1003",
+        email: "emily@school.com",
+        address: "102 Faculty Lane",
+        joinDate: "2018-08-01",
+        salary: 60000,
+        status: "active"
+    },
+    {
+        id: "TCH004",
+        name: "Mr. Robert Wilson",
+        subject: "Chemistry",
+        qualification: "M.Sc. Chemistry",
+        experience: "10 years",
+        phone: "555-1004",
+        email: "robert@school.com",
+        address: "103 Faculty Lane",
+        joinDate: "2017-08-01",
+        salary: 65000,
+        status: "active"
+    },
+    {
+        id: "TCH005",
+        name: "Ms. Lisa Johnson",
+        subject: "Biology",
+        qualification: "M.Sc. Biology",
+        experience: "6 years",
+        phone: "555-1005",
+        email: "lisa@school.com",
+        address: "104 Faculty Lane",
+        joinDate: "2020-08-01",
+        salary: 55000,
+        status: "active"
+    },
+    {
+        id: "TCH006",
+        name: "Mr. David Brown",
+        subject: "History",
+        qualification: "M.A. History",
+        experience: "9 years",
+        phone: "555-1006",
+        email: "david@school.com",
+        address: "105 Faculty Lane",
+        joinDate: "2019-08-01",
+        salary: 58000,
+        status: "on_leave"
+    }
+];
+const classes = [
+    {
+        id: "CLS001",
+        name: "Class 10-A",
+        section: "A",
+        grade: "10",
+        classTeacher: "Dr. Sarah Mitchell",
+        totalStudents: 35,
+        room: "Room 101"
+    },
+    {
+        id: "CLS002",
+        name: "Class 10-B",
+        section: "B",
+        grade: "10",
+        classTeacher: "Prof. John Smith",
+        totalStudents: 33,
+        room: "Room 102"
+    },
+    {
+        id: "CLS003",
+        name: "Class 9-A",
+        section: "A",
+        grade: "9",
+        classTeacher: "Ms. Emily Davis",
+        totalStudents: 38,
+        room: "Room 201"
+    },
+    {
+        id: "CLS004",
+        name: "Class 9-B",
+        section: "B",
+        grade: "9",
+        classTeacher: "Mr. Robert Wilson",
+        totalStudents: 36,
+        room: "Room 202"
+    },
+    {
+        id: "CLS005",
+        name: "Class 8-A",
+        section: "A",
+        grade: "8",
+        classTeacher: "Ms. Lisa Johnson",
+        totalStudents: 40,
+        room: "Room 301"
+    },
+    {
+        id: "CLS006",
+        name: "Class 8-B",
+        section: "B",
+        grade: "8",
+        classTeacher: "Mr. David Brown",
+        totalStudents: 38,
+        room: "Room 302"
+    }
+];
+const subjects = [
+    {
+        id: "SUB001",
+        name: "Mathematics",
+        code: "MATH",
+        teacher: "Dr. Sarah Mitchell",
+        classes: [
+            "10-A",
+            "10-B",
+            "9-A"
+        ],
+        type: "Core"
+    },
+    {
+        id: "SUB002",
+        name: "Physics",
+        code: "PHY",
+        teacher: "Prof. John Smith",
+        classes: [
+            "10-A",
+            "10-B"
+        ],
+        type: "Core"
+    },
+    {
+        id: "SUB003",
+        name: "English",
+        code: "ENG",
+        teacher: "Ms. Emily Davis",
+        classes: [
+            "10-A",
+            "10-B",
+            "9-A",
+            "9-B"
+        ],
+        type: "Core"
+    },
+    {
+        id: "SUB004",
+        name: "Chemistry",
+        code: "CHEM",
+        teacher: "Mr. Robert Wilson",
+        classes: [
+            "10-A",
+            "10-B"
+        ],
+        type: "Core"
+    },
+    {
+        id: "SUB005",
+        name: "Biology",
+        code: "BIO",
+        teacher: "Ms. Lisa Johnson",
+        classes: [
+            "9-A",
+            "9-B",
+            "8-A"
+        ],
+        type: "Core"
+    },
+    {
+        id: "SUB006",
+        name: "History",
+        code: "HIST",
+        teacher: "Mr. David Brown",
+        classes: [
+            "8-A",
+            "8-B"
+        ],
+        type: "Elective"
+    },
+    {
+        id: "SUB007",
+        name: "Computer Science",
+        code: "CS",
+        teacher: "Dr. Sarah Mitchell",
+        classes: [
+            "10-A",
+            "9-A"
+        ],
+        type: "Elective"
+    }
+];
+const fees = [
+    {
+        id: "FEE001",
+        studentId: "STU001",
+        studentName: "Emma Wilson",
+        class: "10-A",
+        feeType: "Tuition Fee",
+        amount: 5000,
+        dueDate: "2024-01-15",
+        paidDate: "2024-01-10",
+        status: "paid",
+        paymentMethod: "Online"
+    },
+    {
+        id: "FEE002",
+        studentId: "STU001",
+        studentName: "Emma Wilson",
+        class: "10-A",
+        feeType: "Lab Fee",
+        amount: 1000,
+        dueDate: "2024-01-15",
+        paidDate: "2024-01-10",
+        status: "paid",
+        paymentMethod: "Online"
+    },
+    {
+        id: "FEE003",
+        studentId: "STU002",
+        studentName: "James Brown",
+        class: "10-A",
+        feeType: "Tuition Fee",
+        amount: 5000,
+        dueDate: "2024-01-15",
+        paidDate: null,
+        status: "pending",
+        paymentMethod: null
+    },
+    {
+        id: "FEE004",
+        studentId: "STU003",
+        studentName: "Sophia Davis",
+        class: "10-B",
+        feeType: "Tuition Fee",
+        amount: 5000,
+        dueDate: "2024-01-15",
+        paidDate: "2024-01-20",
+        status: "paid",
+        paymentMethod: "Cash"
+    },
+    {
+        id: "FEE005",
+        studentId: "STU004",
+        studentName: "Oliver Johnson",
+        class: "9-A",
+        feeType: "Tuition Fee",
+        amount: 4500,
+        dueDate: "2024-01-15",
+        paidDate: null,
+        status: "overdue",
+        paymentMethod: null
+    },
+    {
+        id: "FEE006",
+        studentId: "STU005",
+        studentName: "Ava Martinez",
+        class: "9-A",
+        feeType: "Tuition Fee",
+        amount: 4500,
+        dueDate: "2024-01-15",
+        paidDate: "2024-01-14",
+        status: "paid",
+        paymentMethod: "Check"
+    }
+];
+const attendance = [
+    {
+        id: "ATT001",
+        studentId: "STU001",
+        studentName: "Emma Wilson",
+        class: "10-A",
+        date: "2024-01-08",
+        status: "present",
+        remarks: ""
+    },
+    {
+        id: "ATT002",
+        studentId: "STU002",
+        studentName: "James Brown",
+        class: "10-A",
+        date: "2024-01-08",
+        status: "present",
+        remarks: ""
+    },
+    {
+        id: "ATT003",
+        studentId: "STU003",
+        studentName: "Sophia Davis",
+        class: "10-B",
+        date: "2024-01-08",
+        status: "absent",
+        remarks: "Sick leave"
+    },
+    {
+        id: "ATT004",
+        studentId: "STU004",
+        studentName: "Oliver Johnson",
+        class: "9-A",
+        date: "2024-01-08",
+        status: "present",
+        remarks: ""
+    },
+    {
+        id: "ATT005",
+        studentId: "STU005",
+        studentName: "Ava Martinez",
+        class: "9-A",
+        date: "2024-01-08",
+        status: "late",
+        remarks: "Arrived 15 mins late"
+    },
+    {
+        id: "ATT006",
+        studentId: "STU006",
+        studentName: "Liam Anderson",
+        class: "9-B",
+        date: "2024-01-08",
+        status: "present",
+        remarks: ""
+    }
+];
+const homework = [
+    {
+        id: "HW001",
+        title: "Algebra Practice",
+        subject: "Mathematics",
+        class: "10-A",
+        teacher: "Dr. Sarah Mitchell",
+        assignedDate: "2024-01-05",
+        dueDate: "2024-01-10",
+        description: "Complete exercises 1-20 from Chapter 5",
+        status: "active"
+    },
+    {
+        id: "HW002",
+        title: "Essay Writing",
+        subject: "English",
+        class: "10-A",
+        teacher: "Ms. Emily Davis",
+        assignedDate: "2024-01-06",
+        dueDate: "2024-01-12",
+        description: "Write a 500-word essay on Climate Change",
+        status: "active"
+    },
+    {
+        id: "HW003",
+        title: "Lab Report",
+        subject: "Physics",
+        class: "10-B",
+        teacher: "Prof. John Smith",
+        assignedDate: "2024-01-04",
+        dueDate: "2024-01-08",
+        description: "Submit lab report for Optics experiment",
+        status: "completed"
+    },
+    {
+        id: "HW004",
+        title: "History Research",
+        subject: "History",
+        class: "8-A",
+        teacher: "Mr. David Brown",
+        assignedDate: "2024-01-07",
+        dueDate: "2024-01-14",
+        description: "Research project on World War II",
+        status: "active"
+    }
+];
+const libraryBooks = [
+    {
+        id: "LIB001",
+        title: "Introduction to Calculus",
+        author: "James Stewart",
+        isbn: "978-1285740621",
+        category: "Mathematics",
+        copies: 5,
+        available: 3,
+        location: "Section A-1"
+    },
+    {
+        id: "LIB002",
+        title: "Physics Fundamentals",
+        author: "David Halliday",
+        isbn: "978-1118230725",
+        category: "Science",
+        copies: 4,
+        available: 2,
+        location: "Section B-2"
+    },
+    {
+        id: "LIB003",
+        title: "Pride and Prejudice",
+        author: "Jane Austen",
+        isbn: "978-0141439518",
+        category: "Literature",
+        copies: 6,
+        available: 6,
+        location: "Section C-1"
+    },
+    {
+        id: "LIB004",
+        title: "World History",
+        author: "William Duiker",
+        isbn: "978-1305091207",
+        category: "History",
+        copies: 3,
+        available: 1,
+        location: "Section D-3"
+    },
+    {
+        id: "LIB005",
+        title: "Organic Chemistry",
+        author: "Paula Bruice",
+        isbn: "978-0321803221",
+        category: "Science",
+        copies: 4,
+        available: 4,
+        location: "Section B-4"
+    }
+];
+const transportRoutes = [
+    {
+        id: "TR001",
+        routeNo: "R1",
+        routeName: "North Route",
+        driver: "Michael Johnson",
+        vehicle: "Bus-001",
+        capacity: 45,
+        students: 38,
+        startTime: "7:00 AM",
+        stops: [
+            "Oak Street",
+            "Pine Avenue",
+            "Maple Road",
+            "School"
+        ]
+    },
+    {
+        id: "TR002",
+        routeNo: "R2",
+        routeName: "South Route",
+        driver: "David Williams",
+        vehicle: "Bus-002",
+        capacity: 45,
+        students: 42,
+        startTime: "7:15 AM",
+        stops: [
+            "Cedar Lane",
+            "Elm Street",
+            "Birch Road",
+            "School"
+        ]
+    },
+    {
+        id: "TR003",
+        routeNo: "R3",
+        routeName: "East Route",
+        driver: "Robert Brown",
+        vehicle: "Bus-003",
+        capacity: 40,
+        students: 35,
+        startTime: "7:00 AM",
+        stops: [
+            "Cherry Blvd",
+            "Walnut Ave",
+            "School"
+        ]
+    }
+];
+const hostelRooms = [
+    {
+        id: "HST001",
+        roomNo: "A-101",
+        block: "Block A",
+        type: "Double",
+        capacity: 2,
+        occupied: 2,
+        students: [
+            "STU001",
+            "STU003"
+        ],
+        monthlyFee: 800
+    },
+    {
+        id: "HST002",
+        roomNo: "A-102",
+        block: "Block A",
+        type: "Double",
+        capacity: 2,
+        occupied: 1,
+        students: [
+            "STU005"
+        ],
+        monthlyFee: 800
+    },
+    {
+        id: "HST003",
+        roomNo: "B-101",
+        block: "Block B",
+        type: "Single",
+        capacity: 1,
+        occupied: 1,
+        students: [
+            "STU002"
+        ],
+        monthlyFee: 1000
+    },
+    {
+        id: "HST004",
+        roomNo: "B-102",
+        block: "Block B",
+        type: "Single",
+        capacity: 1,
+        occupied: 0,
+        students: [],
+        monthlyFee: 1000
+    }
+];
+const exams = [
+    {
+        id: "EXM001",
+        name: "Mid-Term Examination",
+        type: "Mid-Term",
+        startDate: "2024-02-15",
+        endDate: "2024-02-25",
+        classes: [
+            "10-A",
+            "10-B",
+            "9-A",
+            "9-B"
+        ],
+        status: "upcoming"
+    },
+    {
+        id: "EXM002",
+        name: "Final Examination",
+        type: "Final",
+        startDate: "2024-05-10",
+        endDate: "2024-05-25",
+        classes: [
+            "10-A",
+            "10-B",
+            "9-A",
+            "9-B",
+            "8-A",
+            "8-B"
+        ],
+        status: "scheduled"
+    },
+    {
+        id: "EXM003",
+        name: "Unit Test 1",
+        type: "Unit Test",
+        startDate: "2024-01-20",
+        endDate: "2024-01-22",
+        classes: [
+            "10-A",
+            "10-B"
+        ],
+        status: "completed"
+    }
+];
+const results = [
+    {
+        id: "RES001",
+        studentId: "STU001",
+        studentName: "Emma Wilson",
+        class: "10-A",
+        exam: "Unit Test 1",
+        subject: "Mathematics",
+        marks: 92,
+        totalMarks: 100,
+        grade: "A+",
+        remarks: "Excellent"
+    },
+    {
+        id: "RES002",
+        studentId: "STU001",
+        studentName: "Emma Wilson",
+        class: "10-A",
+        exam: "Unit Test 1",
+        subject: "Physics",
+        marks: 88,
+        totalMarks: 100,
+        grade: "A",
+        remarks: "Very Good"
+    },
+    {
+        id: "RES003",
+        studentId: "STU002",
+        studentName: "James Brown",
+        class: "10-A",
+        exam: "Unit Test 1",
+        subject: "Mathematics",
+        marks: 75,
+        totalMarks: 100,
+        grade: "B",
+        remarks: "Good"
+    },
+    {
+        id: "RES004",
+        studentId: "STU002",
+        studentName: "James Brown",
+        class: "10-A",
+        exam: "Unit Test 1",
+        subject: "Physics",
+        marks: 82,
+        totalMarks: 100,
+        grade: "A",
+        remarks: "Very Good"
+    }
+];
+const inventory = [
+    {
+        id: "INV001",
+        item: "Desk Chair",
+        category: "Furniture",
+        quantity: 150,
+        available: 142,
+        location: "Warehouse A",
+        lastUpdated: "2024-01-05",
+        status: "adequate"
+    },
+    {
+        id: "INV002",
+        item: "Student Desk",
+        category: "Furniture",
+        quantity: 200,
+        available: 185,
+        location: "Warehouse A",
+        lastUpdated: "2024-01-05",
+        status: "adequate"
+    },
+    {
+        id: "INV003",
+        item: "Whiteboard Marker",
+        category: "Stationery",
+        quantity: 500,
+        available: 120,
+        location: "Store Room",
+        lastUpdated: "2024-01-08",
+        status: "low"
+    },
+    {
+        id: "INV004",
+        item: "Projector",
+        category: "Electronics",
+        quantity: 20,
+        available: 18,
+        location: "IT Room",
+        lastUpdated: "2024-01-06",
+        status: "adequate"
+    },
+    {
+        id: "INV005",
+        item: "Lab Equipment Set",
+        category: "Lab",
+        quantity: 30,
+        available: 28,
+        location: "Science Lab",
+        lastUpdated: "2024-01-04",
+        status: "adequate"
+    }
+];
+const dashboardStats = {
+    totalStudents: 856,
+    totalTeachers: 45,
+    totalClasses: 24,
+    totalRevenue: 425000,
+    attendanceRate: 94.5,
+    feeCollection: 89.2,
+    studentGrowth: 12.5,
+    teacherGrowth: 5.2
+};
+const timetable = [
+    {
+        id: "TT001",
+        class: "10-A",
+        day: "Monday",
+        periods: [
+            {
+                time: "8:00-8:45",
+                subject: "Mathematics",
+                teacher: "Dr. Sarah Mitchell",
+                room: "101"
+            },
+            {
+                time: "8:45-9:30",
+                subject: "Physics",
+                teacher: "Prof. John Smith",
+                room: "Lab 1"
+            },
+            {
+                time: "9:45-10:30",
+                subject: "English",
+                teacher: "Ms. Emily Davis",
+                room: "101"
+            },
+            {
+                time: "10:30-11:15",
+                subject: "Chemistry",
+                teacher: "Mr. Robert Wilson",
+                room: "Lab 2"
+            },
+            {
+                time: "11:30-12:15",
+                subject: "Computer Science",
+                teacher: "Dr. Sarah Mitchell",
+                room: "IT Lab"
+            },
+            {
+                time: "12:15-1:00",
+                subject: "Lunch Break",
+                teacher: "-",
+                room: "-"
+            },
+            {
+                time: "1:00-1:45",
+                subject: "Biology",
+                teacher: "Ms. Lisa Johnson",
+                room: "Lab 3"
+            },
+            {
+                time: "1:45-2:30",
+                subject: "Physical Education",
+                teacher: "Coach Williams",
+                room: "Ground"
+            }
+        ]
+    }
+];
+}),
+"[project]/Downloads/school-management-frontend (1)/app/(dashboard)/exams/page.tsx [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "default",
+    ()=>ExamsPage
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/Downloads/school-management-frontend (1)/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react-jsx-dev-runtime.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$plus$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__Plus$3e$__ = __turbopack_context__.i("[project]/Downloads/school-management-frontend (1)/node_modules/lucide-react/dist/esm/icons/plus.js [app-ssr] (ecmascript) <export default as Plus>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$calendar$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__Calendar$3e$__ = __turbopack_context__.i("[project]/Downloads/school-management-frontend (1)/node_modules/lucide-react/dist/esm/icons/calendar.js [app-ssr] (ecmascript) <export default as Calendar>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$file$2d$text$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__FileText$3e$__ = __turbopack_context__.i("[project]/Downloads/school-management-frontend (1)/node_modules/lucide-react/dist/esm/icons/file-text.js [app-ssr] (ecmascript) <export default as FileText>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$components$2f$ui$2f$page$2d$header$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/Downloads/school-management-frontend (1)/components/ui/page-header.tsx [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/Downloads/school-management-frontend (1)/components/ui/card.tsx [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$components$2f$ui$2f$status$2d$badge$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/Downloads/school-management-frontend (1)/components/ui/status-badge.tsx [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$components$2f$ui$2f$button$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/Downloads/school-management-frontend (1)/components/ui/button.tsx [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$data$2f$mock$2d$data$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/Downloads/school-management-frontend (1)/data/mock-data.ts [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/Downloads/school-management-frontend (1)/node_modules/next/dist/client/app-dir/link.js [app-ssr] (ecmascript)");
+"use client";
+;
+;
+;
+;
+;
+;
+;
+;
+function ExamsPage() {
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+        className: "space-y-6",
+        children: [
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$components$2f$ui$2f$page$2d$header$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["PageHeader"], {
+                title: "Examinations",
+                description: "Manage exam schedules and results",
+                action: {
+                    label: "Schedule Exam",
+                    href: "/exams/add",
+                    icon: __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$plus$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__Plus$3e$__["Plus"]
+                }
+            }, void 0, false, {
+                fileName: "[project]/Downloads/school-management-frontend (1)/app/(dashboard)/exams/page.tsx",
+                lineNumber: 14,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: "grid gap-4 lg:grid-cols-2",
+                children: __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$data$2f$mock$2d$data$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["exams"].map((exam)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Card"], {
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["CardHeader"], {
+                                className: "pb-3",
+                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                    className: "flex items-start justify-between",
+                                    children: [
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                            children: [
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["CardTitle"], {
+                                                    className: "text-lg",
+                                                    children: exam.name
+                                                }, void 0, false, {
+                                                    fileName: "[project]/Downloads/school-management-frontend (1)/app/(dashboard)/exams/page.tsx",
+                                                    lineNumber: 30,
+                                                    columnNumber: 19
+                                                }, this),
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                                    className: "text-sm text-muted-foreground mt-1",
+                                                    children: exam.type
+                                                }, void 0, false, {
+                                                    fileName: "[project]/Downloads/school-management-frontend (1)/app/(dashboard)/exams/page.tsx",
+                                                    lineNumber: 31,
+                                                    columnNumber: 19
+                                                }, this)
+                                            ]
+                                        }, void 0, true, {
+                                            fileName: "[project]/Downloads/school-management-frontend (1)/app/(dashboard)/exams/page.tsx",
+                                            lineNumber: 29,
+                                            columnNumber: 17
+                                        }, this),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$components$2f$ui$2f$status$2d$badge$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["StatusBadge"], {
+                                            status: exam.status
+                                        }, void 0, false, {
+                                            fileName: "[project]/Downloads/school-management-frontend (1)/app/(dashboard)/exams/page.tsx",
+                                            lineNumber: 33,
+                                            columnNumber: 17
+                                        }, this)
+                                    ]
+                                }, void 0, true, {
+                                    fileName: "[project]/Downloads/school-management-frontend (1)/app/(dashboard)/exams/page.tsx",
+                                    lineNumber: 28,
+                                    columnNumber: 15
+                                }, this)
+                            }, void 0, false, {
+                                fileName: "[project]/Downloads/school-management-frontend (1)/app/(dashboard)/exams/page.tsx",
+                                lineNumber: 27,
+                                columnNumber: 13
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["CardContent"], {
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                        className: "space-y-3",
+                                        children: [
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                className: "flex items-center gap-3 text-sm",
+                                                children: [
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$calendar$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__Calendar$3e$__["Calendar"], {
+                                                        className: "h-4 w-4 text-muted-foreground"
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/Downloads/school-management-frontend (1)/app/(dashboard)/exams/page.tsx",
+                                                        lineNumber: 39,
+                                                        columnNumber: 19
+                                                    }, this),
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                        children: [
+                                                            exam.startDate,
+                                                            " - ",
+                                                            exam.endDate
+                                                        ]
+                                                    }, void 0, true, {
+                                                        fileName: "[project]/Downloads/school-management-frontend (1)/app/(dashboard)/exams/page.tsx",
+                                                        lineNumber: 40,
+                                                        columnNumber: 19
+                                                    }, this)
+                                                ]
+                                            }, void 0, true, {
+                                                fileName: "[project]/Downloads/school-management-frontend (1)/app/(dashboard)/exams/page.tsx",
+                                                lineNumber: 38,
+                                                columnNumber: 17
+                                            }, this),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                className: "flex items-center gap-3 text-sm",
+                                                children: [
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$file$2d$text$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__FileText$3e$__["FileText"], {
+                                                        className: "h-4 w-4 text-muted-foreground"
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/Downloads/school-management-frontend (1)/app/(dashboard)/exams/page.tsx",
+                                                        lineNumber: 45,
+                                                        columnNumber: 19
+                                                    }, this),
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                        children: [
+                                                            "Classes: ",
+                                                            exam.classes.join(", ")
+                                                        ]
+                                                    }, void 0, true, {
+                                                        fileName: "[project]/Downloads/school-management-frontend (1)/app/(dashboard)/exams/page.tsx",
+                                                        lineNumber: 46,
+                                                        columnNumber: 19
+                                                    }, this)
+                                                ]
+                                            }, void 0, true, {
+                                                fileName: "[project]/Downloads/school-management-frontend (1)/app/(dashboard)/exams/page.tsx",
+                                                lineNumber: 44,
+                                                columnNumber: 17
+                                            }, this)
+                                        ]
+                                    }, void 0, true, {
+                                        fileName: "[project]/Downloads/school-management-frontend (1)/app/(dashboard)/exams/page.tsx",
+                                        lineNumber: 37,
+                                        columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                        className: "flex gap-2 mt-4 pt-4 border-t border-border",
+                                        children: [
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$components$2f$ui$2f$button$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Button"], {
+                                                variant: "outline",
+                                                size: "sm",
+                                                className: "flex-1 bg-transparent",
+                                                children: "View Schedule"
+                                            }, void 0, false, {
+                                                fileName: "[project]/Downloads/school-management-frontend (1)/app/(dashboard)/exams/page.tsx",
+                                                lineNumber: 50,
+                                                columnNumber: 17
+                                            }, this),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$components$2f$ui$2f$button$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Button"], {
+                                                size: "sm",
+                                                className: "flex-1",
+                                                asChild: true,
+                                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
+                                                    href: "/results",
+                                                    children: "View Results"
+                                                }, void 0, false, {
+                                                    fileName: "[project]/Downloads/school-management-frontend (1)/app/(dashboard)/exams/page.tsx",
+                                                    lineNumber: 54,
+                                                    columnNumber: 19
+                                                }, this)
+                                            }, void 0, false, {
+                                                fileName: "[project]/Downloads/school-management-frontend (1)/app/(dashboard)/exams/page.tsx",
+                                                lineNumber: 53,
+                                                columnNumber: 17
+                                            }, this)
+                                        ]
+                                    }, void 0, true, {
+                                        fileName: "[project]/Downloads/school-management-frontend (1)/app/(dashboard)/exams/page.tsx",
+                                        lineNumber: 49,
+                                        columnNumber: 15
+                                    }, this)
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/Downloads/school-management-frontend (1)/app/(dashboard)/exams/page.tsx",
+                                lineNumber: 36,
+                                columnNumber: 13
+                            }, this)
+                        ]
+                    }, exam.id, true, {
+                        fileName: "[project]/Downloads/school-management-frontend (1)/app/(dashboard)/exams/page.tsx",
+                        lineNumber: 26,
+                        columnNumber: 11
+                    }, this))
+            }, void 0, false, {
+                fileName: "[project]/Downloads/school-management-frontend (1)/app/(dashboard)/exams/page.tsx",
+                lineNumber: 24,
+                columnNumber: 7
+            }, this)
+        ]
+    }, void 0, true, {
+        fileName: "[project]/Downloads/school-management-frontend (1)/app/(dashboard)/exams/page.tsx",
+        lineNumber: 13,
+        columnNumber: 5
+    }, this);
+}
+}),
+"[project]/Downloads/school-management-frontend (1)/node_modules/lucide-react/dist/esm/icons/plus.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+/**
+ * @license lucide-react v0.454.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */ __turbopack_context__.s([
+    "default",
+    ()=>Plus
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$createLucideIcon$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/Downloads/school-management-frontend (1)/node_modules/lucide-react/dist/esm/createLucideIcon.js [app-ssr] (ecmascript)");
+;
+const Plus = (0, __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$createLucideIcon$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"])("Plus", [
+    [
+        "path",
+        {
+            d: "M5 12h14",
+            key: "1ays0h"
+        }
+    ],
+    [
+        "path",
+        {
+            d: "M12 5v14",
+            key: "s699le"
+        }
+    ]
+]);
+;
+ //# sourceMappingURL=plus.js.map
+}),
+"[project]/Downloads/school-management-frontend (1)/node_modules/lucide-react/dist/esm/icons/plus.js [app-ssr] (ecmascript) <export default as Plus>", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "Plus",
+    ()=>__TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$plus$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"]
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$plus$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/Downloads/school-management-frontend (1)/node_modules/lucide-react/dist/esm/icons/plus.js [app-ssr] (ecmascript)");
+}),
+"[project]/Downloads/school-management-frontend (1)/node_modules/lucide-react/dist/esm/icons/calendar.js [app-ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+/**
+ * @license lucide-react v0.454.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */ __turbopack_context__.s([
+    "default",
+    ()=>Calendar
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$createLucideIcon$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/Downloads/school-management-frontend (1)/node_modules/lucide-react/dist/esm/createLucideIcon.js [app-ssr] (ecmascript)");
+;
+const Calendar = (0, __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$createLucideIcon$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"])("Calendar", [
+    [
+        "path",
+        {
+            d: "M8 2v4",
+            key: "1cmpym"
+        }
+    ],
+    [
+        "path",
+        {
+            d: "M16 2v4",
+            key: "4m81vk"
+        }
+    ],
+    [
+        "rect",
+        {
+            width: "18",
+            height: "18",
+            x: "3",
+            y: "4",
+            rx: "2",
+            key: "1hopcy"
+        }
+    ],
+    [
+        "path",
+        {
+            d: "M3 10h18",
+            key: "8toen8"
+        }
+    ]
+]);
+;
+ //# sourceMappingURL=calendar.js.map
+}),
+"[project]/Downloads/school-management-frontend (1)/node_modules/lucide-react/dist/esm/icons/calendar.js [app-ssr] (ecmascript) <export default as Calendar>", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "Calendar",
+    ()=>__TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$calendar$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"]
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$Downloads$2f$school$2d$management$2d$frontend__$28$1$292f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$calendar$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/Downloads/school-management-frontend (1)/node_modules/lucide-react/dist/esm/icons/calendar.js [app-ssr] (ecmascript)");
+}),
+];
+
+//# sourceMappingURL=Downloads_school-management-frontend%20%281%29_72ca4593._.js.map
